@@ -1,25 +1,25 @@
 class Terramantle < Formula
   desc "Terramantle CLI — discover the registry, push provider lock files, operate state."
   homepage "https://terramantle.dev"
-  version "0.12.3"
+  version "0.12.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.3/cli-aarch64-apple-darwin.tar.xz"
-      sha256 "f730a71358a24e2f358d5c90e37b549d92f35179d27a3d02404a0eecc380f3e2"
+      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.4/cli-aarch64-apple-darwin.tar.xz"
+      sha256 "3e1a7c566b1ef8ea5746348ef18773228310e506f02c6c475e71b34b3a11478c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.3/cli-x86_64-apple-darwin.tar.xz"
-      sha256 "24c094d07c49eaf28c992d6e34e5c2f200813f2fb9c86963438f092944baebaf"
+      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.4/cli-x86_64-apple-darwin.tar.xz"
+      sha256 "c15feba58995c57976c20c52362bdc2e96758f57aa9d7ff77802e00514a9793d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.3/cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d9df1ebf19e9234fd35ea76df1f1257009324ffea069caa77fd288c0afd2cf9f"
+      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.4/cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5e50926bfa5dbc14851a9267031791938dc8054f2def88ad53eb0225a9f9c627"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.3/cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1491ea5ea86d742181bfb8e3376c566d5526b04a1f1689092682f01f6f6ee493"
+      url "https://github.com/terramantle/terramantle-cli/releases/download/v0.12.4/cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "076944f1e6704d714f7b8579ae2f8a041a3c82040afc205649ebafb587e0c222"
     end
   end
   license "MIT"
